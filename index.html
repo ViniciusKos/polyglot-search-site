@@ -1,17 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ===== SEO: domain: polyglotsearch.com ===== -->
-<title>SEO for English Schools in Miami | Polyglot Search</title>
-<meta name="description" content="SEO for English and ESL schools in Miami. Help local and international students find your English school on Google, in English, Portuguese and Spanish. Get a free SEO audit.">
+<!-- ===== SEO: domain: polyglotsearch.com (pt-BR, Rio de Janeiro). The English Miami page lives at /en/ ===== -->
+<title>SEO para Escolas de Inglês no Rio de Janeiro | Polyglot Search</title>
+<meta name="description" content="SEO para escolas de inglês no Rio de Janeiro. Faça sua escola de inglês aparecer no Google e no Maps para os alunos do seu bairro. Peça um diagnóstico grátis.">
 <link rel="canonical" href="https://polyglotsearch.com/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://polyglotsearch.com/">
-<meta property="og:title" content="SEO for English Schools in Miami">
-<meta property="og:description" content="Help more students find your English school in Miami on Google. Get a free SEO audit.">
+<meta property="og:title" content="SEO para Escolas de Inglês no Rio de Janeiro">
+<meta property="og:description" content="Mais alunos do seu bairro encontrando a sua escola no Google. Peça um diagnóstico de SEO grátis.">
 <meta property="og:site_name" content="Polyglot Search">
 <meta property="og:image" content="https://polyglotsearch.com/logo.webp">
 <meta name="theme-color" content="#112846">
@@ -28,12 +29,13 @@
   "name": "Polyglot Search",
   "url": "https://polyglotsearch.com/",
   "logo": "https://polyglotsearch.com/logo.webp",
-  "founder": { "@type": "Person", "name": "Vinicius" },
+  "image": "https://polyglotsearch.com/vinicius.webp",
+  "founder": { "@type": "Person", "name": "Vinicius", "jobTitle": "Fundador", "knowsLanguage": ["pt-BR", "en", "es", "fr"] },
   "email": "hello@polyglotsearch.com",
-  "description": "SEO services for English and ESL schools in Miami.",
+  "description": "SEO para escolas de inglês no Rio de Janeiro.",
   "serviceType": "Search Engine Optimization",
-  "areaServed": { "@type": "City", "name": "Miami" },
-  "knowsLanguage": ["en", "pt"]
+  "areaServed": { "@type": "City", "name": "Rio de Janeiro" },
+  "availableLanguage": ["pt-BR"]
 }
 </script>
 
@@ -49,6 +51,8 @@
     --display:"Outfit", "Inter", system-ui, sans-serif;
     --sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
     --tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23112846' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+    /* Calçadão-style waves: the one local motif, used only on the two dark sections */
+    --waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='48' viewBox='0 0 120 48'%3E%3Cpath d='M0 12 Q30 -6 60 12 T120 12 M0 36 Q30 18 60 36 T120 36' fill='none' stroke='%23ffffff' stroke-width='9'/%3E%3C/svg%3E");
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
@@ -58,7 +62,7 @@
   .wrap{max-width:1120px; margin:0 auto; padding:0 20px}
   h1,h2,h3{line-height:1.15; margin:0 0 .5em}
   h1,h2{font-family:var(--display); font-weight:800; letter-spacing:-.02em}
-  h1{font-size:clamp(2.3rem, 5.2vw, 3.7rem)}
+  h1{font-size:clamp(2rem, 4.3vw, 3rem)}
   h2{font-size:clamp(1.8rem, 3.6vw, 2.6rem)}
   h3{font-size:1.15rem; font-weight:700}
   p{margin:0 0 1em}
@@ -95,7 +99,9 @@
   .section-head{max-width:740px; margin-bottom:44px}
   .section-head p{color:var(--ink-2); font-size:1.08rem}
   .tinted{background:var(--paper-2)}
-  .band{background:var(--ink); color:#fff}
+  .band{position:relative; background:var(--ink); color:#fff; overflow:hidden}
+  .band::before{content:""; position:absolute; inset:0; background:var(--waves); background-size:120px 48px; opacity:.025; pointer-events:none}
+  .band > .wrap{position:relative}
   .band .kicker{color:var(--gold)}
   .band .btn{box-shadow:none}
   @media (max-width:700px){ section{padding:64px 0} }
@@ -112,17 +118,26 @@
   .cta-row{display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; margin-top:30px}
   .fine{font-size:.9rem; color:var(--ink-3)}
   .fine span{white-space:nowrap}
+  .trust{list-style:none; margin:28px 0 0; padding:20px 0 0; border-top:1px solid var(--line);
+         display:grid; grid-template-columns:1fr 1fr; gap:10px 22px; font-size:.93rem; color:var(--ink-2); max-width:34em}
+  .trust li{display:flex; gap:10px; align-items:flex-start; line-height:1.4}
+  .trust li::before{content:""; flex:none; width:20px; height:20px; border-radius:50%; background:var(--gold) var(--tick) center/12px no-repeat}
+  .trust strong{color:var(--ink); font-weight:600}
+  @media (max-width:520px){ .trust{grid-template-columns:1fr} }
   .serp{justify-self:end; width:100%; max-width:460px; background:var(--card); border:1px solid var(--line);
         border-radius:18px; box-shadow:var(--shadow); padding:18px}
   .serp-bar{display:flex; align-items:center; gap:10px; border:1px solid var(--line); border-radius:999px;
             padding:10px 16px; font-size:.95rem; color:var(--ink)}
   .serp-bar svg{width:18px; height:18px; color:var(--ink-3)}
-  .serp-map{position:relative; height:140px; margin:14px 0; border-radius:12px; overflow:hidden;
+  .serp-map{position:relative; height:150px; margin:14px 0; border-radius:12px; overflow:hidden;
             background:
-              linear-gradient(104deg, rgba(0,0,0,0) 74%, #cbe3ec 74%),
+              linear-gradient(174deg, rgba(0,0,0,0) 76%, #cbe3ec 76%),
+              radial-gradient(60px 44px at 86% 30%, #d3e4cf 0 98%, rgba(0,0,0,0) 100%),
               repeating-linear-gradient(0deg, rgba(0,0,0,0) 0 32px, #fff 32px 36px),
               repeating-linear-gradient(90deg, rgba(0,0,0,0) 0 46px, #fff 46px 50px),
               #e8f0e7}
+  .mlabel{position:absolute; font-size:.68rem; font-weight:600; color:#5c6b7d; background:rgba(255,255,255,.8);
+          padding:1px 6px; border-radius:4px; letter-spacing:.01em}
   .mpin{position:absolute; width:26px; height:26px; border-radius:50% 50% 50% 0; transform:rotate(-45deg);
         background:#8a97a6; display:grid; place-items:center; box-shadow:0 2px 6px rgba(0,0,0,.2)}
   .mpin b{transform:rotate(45deg); color:#fff; font-size:.75rem}
@@ -187,15 +202,14 @@
   .solution em{font-style:normal; color:#fff; font-weight:600}
   @media (max-width:920px){ .solutions-grid{grid-template-columns:1fr; gap:16px} }
 
-  /* ---------- 4. Social proof ---------- */
-  .slots{display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; margin-bottom:32px}
-  .slot{border:2px dashed #c6cfdd; border-radius:var(--radius); padding:22px; background:rgba(255,255,255,.65)}
-  .slot-top{display:flex; justify-content:space-between; align-items:center; gap:10px; font-size:.88rem; font-weight:700;
-            color:var(--ink-2); margin-bottom:18px}
-  .slot-open{background:var(--gold-soft); color:var(--gold-text); padding:3px 10px; border-radius:999px; font-size:.78rem; white-space:nowrap}
-  .slot-chart{display:flex; align-items:flex-end; gap:6px; height:70px; margin-bottom:16px; padding-bottom:6px; border-bottom:2px solid var(--paper-2)}
-  .slot-chart i{flex:1; background:var(--navy-soft); border-radius:4px 4px 0 0}
-  .slot p{margin:0; font-size:.93rem; color:var(--ink-3)}
+  /* ---------- 4. Free audit + founding schools ---------- */
+  .pcard{background:var(--card); border:1px solid var(--line); border-top:6px solid var(--gold); border-radius:var(--radius); padding:32px; margin-bottom:32px}
+  .pcard h3{font-size:1.3rem; margin-bottom:.9em}
+  .pcard .checks{grid-template-columns:1fr 1fr; gap:14px 32px; margin-bottom:20px}
+  .ptag{display:inline-block; font-size:.78rem; font-weight:700; color:var(--ink-2); background:var(--paper-2);
+        padding:3px 10px; border-radius:999px; margin-bottom:14px}
+  .pnote{margin:0; font-size:.92rem; color:var(--ink-3)}
+  @media (max-width:700px){ .pcard{padding:22px} .pcard .checks{grid-template-columns:1fr} }
   /* Real case-study card (use when you have results; see template in Section 4) */
   .case{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
   .case img{width:100%; aspect-ratio:16/10; object-fit:cover; border-bottom:1px solid var(--line)}
@@ -213,10 +227,7 @@
   .checks li, .diff li{display:flex; gap:12px; align-items:flex-start}
   .checks li::before, .diff li::before{content:""; flex:none; width:22px; height:22px; margin-top:2px; border-radius:50%;
                                        background:var(--gold) var(--tick) center/14px no-repeat}
-  @media (max-width:860px){
-    .slots{grid-template-columns:1fr}
-    .founding{grid-template-columns:1fr; gap:24px; padding:32px 22px}
-  }
+  @media (max-width:860px){ .founding{grid-template-columns:1fr; gap:24px; padding:32px 22px} }
 
   /* ---------- 5. Why you? ---------- */
   .whyus-grid{display:grid; grid-template-columns:1.25fr .75fr; gap:56px; align-items:center}
@@ -236,6 +247,9 @@
   .photo{width:100%; height:auto; aspect-ratio:3/4; border-radius:16px; object-fit:cover; object-position:center top;
          background:var(--paper-2)}
   .about-text p{color:var(--ink-2)}
+  .langs{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 1.2em; padding:0; list-style:none}
+  .langs li{font-size:.85rem; font-weight:600; color:var(--ink); background:var(--paper-2); padding:4px 12px; border-radius:999px}
+  .langs li.native{background:var(--gold-soft); color:var(--gold-text)}
   .signature{font-family:var(--display); font-weight:700; color:var(--ink) !important; font-size:1.1rem; margin:0}
   @media (max-width:820px){
     .about-card{grid-template-columns:1fr; gap:24px; padding:24px}
@@ -253,8 +267,10 @@
   .faq details p{margin:0; padding:0 22px 22px; color:var(--ink-2)}
 
   /* Final CTA */
-  .final{text-align:center; background:var(--ink); color:#fff; border-radius:24px; padding:68px 28px;
+  .final{position:relative; overflow:hidden; text-align:center; background:var(--ink); color:#fff; border-radius:24px; padding:68px 28px;
          background-image:radial-gradient(700px 300px at 50% -20%, rgba(249,185,54,.22), rgba(249,185,54,0) 70%)}
+  .final::before{content:""; position:absolute; inset:0; background:var(--waves); background-size:120px 48px; opacity:.035; pointer-events:none}
+  .final > *{position:relative}
   .final p{color:rgba(255,255,255,.8); max-width:560px; margin:0 auto 30px; font-size:1.1rem}
   .final .btn{box-shadow:none}
   .email-line{margin-top:24px; display:flex; justify-content:center; align-items:center; gap:10px; flex-wrap:wrap;
@@ -273,21 +289,21 @@
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Pular para o conteúdo</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Polyglot Search, home">
+    <a class="brand" href="#top" aria-label="Polyglot Search, início">
       <img src="logo.webp" alt="Polyglot Search" width="154" height="44">
     </a>
-    <nav class="nav" aria-label="Main">
-      <a href="#why-seo">Why SEO</a>
-      <a href="#services">Services</a>
-      <a href="#why-us">Why Us</a>
-      <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#por-que-seo">Por que SEO</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#diagnostico">O que você recebe</a>
+      <a href="#sobre">Quem sou</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <a class="btn btn-sm" href="mailto:hello@polyglotsearch.com?subject=Free%20SEO%20audit%20request&amp;body=Hi%20Vinicius%2C%0D%0A%0D%0AI%27d%20like%20a%20free%20SEO%20audit%20for%20my%20English%20school.%0D%0A%0D%0ASchool%20name%3A%20%0D%0AWebsite%3A%20%0D%0ACity%3A%20%0D%0AMain%20programs%20(General%20English%2C%20TOEFL%2C%20F-1...)%3A%20%0D%0A%0D%0AThanks!">Free audit</a>
+    <a class="btn btn-sm" href="mailto:hello@polyglotsearch.com?subject=Diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis&amp;body=Ol%C3%A1%2C%20Vinicius%21%0D%0A%0D%0AQuero%20um%20diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis%20para%20a%20minha%20escola.%0D%0A%0D%0ANome%20da%20escola%3A%20%0D%0ASite%3A%20%0D%0ABairro%3A%20%0D%0ACursos%20principais%20%28adultos%2C%20kids%2C%20preparat%C3%B3rios...%29%3A%20%0D%0A%0D%0AObrigado%21">Diagnóstico grátis</a>
   </div>
 </header>
 
@@ -297,56 +313,65 @@
 <div class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <p class="hello">Hey 👋 I'm Vinicius</p>
-      <h1>SEO for <span class="hl">English Schools</span> in Miami</h1>
-      <p class="lead">I help English and ESL schools in Miami, from Brickell to Doral and Miami Beach, rank on Google and turn searches into enrollment inquiries from local and international students, in English, Portuguese and Spanish.</p>
+      <p class="hello">Oi 👋 eu sou o Vinicius</p>
+      <h1>Ajudo sua escola a conseguir <span class="hl">mais alunos</span> pelos resultados do Google e menções de IA</h1>
+      <p class="lead">Faço SEO para escolas de inglês no Rio de Janeiro, da Tijuca à Barra e de Botafogo ao Méier, para que apareçam no Google e no Maps quando alguém do bairro procura um curso, e para transformar essas buscas em pedidos de aula experimental e matrículas.</p>
       <div class="cta-row">
-        <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Free%20SEO%20audit%20request&amp;body=Hi%20Vinicius%2C%0D%0A%0D%0AI%27d%20like%20a%20free%20SEO%20audit%20for%20my%20English%20school.%0D%0A%0D%0ASchool%20name%3A%20%0D%0AWebsite%3A%20%0D%0ACity%3A%20%0D%0AMain%20programs%20(General%20English%2C%20TOEFL%2C%20F-1...)%3A%20%0D%0A%0D%0AThanks!">
-          Get Your Free SEO Audit
+        <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis&amp;body=Ol%C3%A1%2C%20Vinicius%21%0D%0A%0D%0AQuero%20um%20diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis%20para%20a%20minha%20escola.%0D%0A%0D%0ANome%20da%20escola%3A%20%0D%0ASite%3A%20%0D%0ABairro%3A%20%0D%0ACursos%20principais%20%28adultos%2C%20kids%2C%20preparat%C3%B3rios...%29%3A%20%0D%0A%0D%0AObrigado%21">
+          Quero meu diagnóstico grátis
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <p class="fine" style="margin:0"><span>100% free</span> · <span>By email in 3 business days</span> · <span>No obligation</span></p>
+        <p class="fine" style="margin:0"><span>100% grátis</span> · <span>Por e-mail em até 3 dias úteis</span> · <span>Sem compromisso</span></p>
       </div>
+      <ul class="trust">
+        <li><span><strong>Sem fidelidade:</strong> mês a mês</span></li>
+        <li><span><strong>Você fala comigo,</strong> sem intermediários</span></li>
+        <li><span><strong>Relatório mensal</strong> em português claro</span></li>
+        <li><span><strong>Reuniões por vídeo</strong> no horário de Brasília</span></li>
+      </ul>
     </div>
 
-    <div class="serp" role="img" aria-label="Illustration: an English school ranking first in local Google results for the search 'english classes miami'">
+    <div class="serp" role="img" aria-label="Ilustração: uma escola de inglês em primeiro lugar no Google Maps para a busca 'curso de inglês na tijuca'">
       <div class="serp-bar">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        english classes miami
+        curso de inglês na tijuca
       </div>
       <div class="serp-map" aria-hidden="true">
-        <span class="mpin top" style="left:46%; top:30%"><b>1</b></span>
-        <span class="mpin" style="left:18%; top:52%"><b>2</b></span>
-        <span class="mpin" style="left:66%; top:58%"><b>3</b></span>
+        <span class="mlabel" style="left:6%; top:10%">Tijuca</span>
+        <span class="mlabel" style="left:58%; top:8%">Maracanã</span>
+        <span class="mlabel" style="left:10%; top:66%">Vila Isabel</span>
+        <span class="mpin top" style="left:40%; top:26%"><b>1</b></span>
+        <span class="mpin" style="left:22%; top:40%"><b>2</b></span>
+        <span class="mpin" style="left:64%; top:50%"><b>3</b></span>
       </div>
       <ol class="serp-list" aria-hidden="true">
-        <li class="you"><span class="rank">1</span><div><strong>Your English School</strong><span class="stars">★★★★★</span> 4.9 · ESL &amp; TOEFL prep · Brickell</div><span class="you-tag">That's you</span></li>
-        <li><span class="rank">2</span><div><strong>Competitor English Center</strong><span class="stars">★★★★</span> 4.3 · Doral</div></li>
-        <li><span class="rank">3</span><div><strong>Another English Academy</strong><span class="stars">★★★★</span> 4.1 · Miami Beach</div></li>
+        <li class="you"><span class="rank">1</span><div><strong>Sua Escola de Inglês</strong><span class="stars">★★★★★</span> 4,9 · Inglês para adultos e kids · Tijuca</div><span class="you-tag">É você</span></li>
+        <li><span class="rank">2</span><div><strong>Curso de Inglês Concorrente</strong><span class="stars">★★★★</span> 4,4 · Tijuca</div></li>
+        <li><span class="rank">3</span><div><strong>Outra Escola de Inglês</strong><span class="stars">★★★★</span> 4,2 · Vila Isabel</div></li>
       </ol>
-      <p class="serp-caption">Where your school should be when students search.</p>
+      <p class="serp-caption">Onde a sua escola deveria estar quando o aluno pesquisa.</p>
     </div>
   </div>
 </div>
 
 <div class="strip">
   <div class="wrap">
-    <b>Built for:</b>
-    <span>General English &amp; ESL</span>
-    <span>Intensive English (F-1 visa)</span>
-    <span>TOEFL &amp; IELTS prep</span>
-    <span>Business English</span>
-    <span>English for kids &amp; teens</span>
+    <b>Para escolas de:</b>
+    <span>Inglês para adultos</span>
+    <span>Kids &amp; teens</span>
+    <span>Conversação</span>
+    <span>Preparatórios (TOEFL, IELTS, Cambridge)</span>
+    <span>Inglês corporativo</span>
   </div>
 </div>
 
 <!-- ================= SECTION 2: WHY SEO? ================= -->
-<section id="why-seo">
+<section id="por-que-seo">
   <div class="wrap why-grid">
     <div class="why-intro">
-      <span class="kicker">Why SEO?</span>
-      <h2>5 Reasons Your Miami English School Needs SEO (in 2026)</h2>
-      <p>Your future students are already searching for a school like yours. The only question is whether they find you or a competitor.</p>
+      <span class="kicker">Por que SEO?</span>
+      <h2>5 motivos para a sua escola de inglês investir em SEO em 2027</h2>
+      <p>Seus futuros alunos já estão procurando uma escola como a sua. A única pergunta é se vão encontrar você ou o concorrente da esquina.</p>
       <div class="art" aria-hidden="true">
         <svg viewBox="0 0 360 220" role="presentation">
           <line x1="20" y1="202" x2="340" y2="202" stroke="#e0e5ee" stroke-width="2"/>
@@ -358,9 +383,9 @@
           <polyline points="44,146 118,122 184,92 246,56 300,22" fill="none" stroke="#f9b936" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
           <path d="M288 16 L306 18 L302 36" fill="none" stroke="#f9b936" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
           <g font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">
-            <rect x="16" y="14" width="74" height="30" rx="15" fill="#e6ecf5"/><text x="53" y="34" text-anchor="middle" fill="#112846">Hello</text>
-            <rect x="60" y="56" width="58" height="30" rx="15" fill="#fdf1d6"/><text x="89" y="76" text-anchor="middle" fill="#8a5a00">Olá</text>
-            <rect x="130" y="24" width="64" height="30" rx="15" fill="#eef1f6"/><text x="162" y="44" text-anchor="middle" fill="#112846">Hola</text>
+            <rect x="16" y="14" width="64" height="30" rx="15" fill="#fdf1d6"/><text x="48" y="34" text-anchor="middle" fill="#8a5a00">Olá</text>
+            <rect x="56" y="56" width="70" height="30" rx="15" fill="#e6ecf5"/><text x="91" y="76" text-anchor="middle" fill="#112846">Hello</text>
+            <rect x="134" y="24" width="64" height="30" rx="15" fill="#eef1f6"/><text x="166" y="44" text-anchor="middle" fill="#112846">Hi!</text>
           </g>
         </svg>
       </div>
@@ -368,137 +393,120 @@
 
     <ol class="reasons">
       <li>
-        <h3>Students Google you before they enroll</h3>
-        <p><em>ESL classes Miami</em>, <em>English school near me</em>, <em>English classes Brickell</em>: whether it's a local professional improving their English or a student abroad planning a semester in Miami, the search starts on Google. If your school isn't on page one, those students enroll somewhere else.</p>
+        <h3>O aluno pesquisa no Google antes de fazer a matrícula</h3>
+        <p><em>curso de inglês na Tijuca</em>, <em>escola de inglês perto de mim</em>, <em>aula de inglês Botafogo</em>: seja um adulto que precisa do inglês no trabalho ou uma mãe procurando curso para o filho, a escolha começa no Google. Se a sua escola não aparece na primeira página, o aluno se matricula em outra.</p>
       </li>
       <li>
-        <h3>International students search in Portuguese and Spanish</h3>
-        <p>Many of your future students live in Brazil and Latin America and search in their own language: <em>curso de inglês em Miami</em>, <em>escuela de inglés en Miami</em>. Most Miami English schools only have pages in English, which leaves that traffic to whoever shows up first.</p>
+        <h3>Competir com as grandes redes sem o orçamento delas</h3>
+        <p>As franquias investem pesado em marca e anúncios. Mas, na busca local, uma escola de bairro bem otimizada pode aparecer ao lado delas, ou na frente, para quem quer estudar perto de casa ou do trabalho.</p>
       </li>
       <li>
-        <h3>Ads and agent commissions keep getting more expensive</h3>
-        <p>Paid clicks cost more every year and stop the moment you stop paying. Recruitment agents take a commission on every student. SEO builds a channel you own, and it compounds over time.</p>
+        <h3>Anúncios ficam mais caros a cada ano</h3>
+        <p>Meta Ads e Google Ads custam mais a cada temporada de matrícula e param de trazer alunos no dia em que você para de pagar. O SEO constrói um canal que é seu e que cresce com o tempo.</p>
       </li>
       <li>
-        <h3>Google Maps is your new front door</h3>
-        <p>For local students, the map results are often the first thing they see. A complete, well-reviewed Google Business Profile is one of the fastest wins for an English school in Miami.</p>
+        <h3>O Google Maps é a nova fachada da escola</h3>
+        <p>Para quem mora no bairro, o mapa costuma ser a primeira coisa que aparece. Um Perfil da Empresa no Google completo, com fotos, horários e boas avaliações, é uma das vitórias mais rápidas para uma escola de inglês.</p>
       </li>
       <li>
-        <h3>AI search now recommends schools</h3>
-        <p>Google's AI Overviews and assistants like ChatGPT answer "best English school in Miami" directly. They pull from sites with clear, trustworthy information about courses, prices, visas and schedules, which is exactly what good SEO builds.</p>
+        <h3>A inteligência artificial já recomenda escolas</h3>
+        <p>As Visões gerais criadas por IA do Google e assistentes como o ChatGPT já respondem <em>"qual o melhor curso de inglês na Barra"</em>. Eles usam sites com informações claras e confiáveis sobre cursos, horários, metodologia e aula experimental. É exatamente isso que um bom SEO constrói.</p>
       </li>
     </ol>
   </div>
 </section>
 
 <!-- ================= SECTION 3: SOLUTIONS (1–3 core services) ================= -->
-<section class="band" id="services">
+<section class="band" id="servicos">
   <div class="wrap solutions-grid">
     <div class="solutions-head">
-      <span class="kicker">Solutions</span>
-      <h2>Our SEO Services for Miami English Schools</h2>
-      <p>Less busywork, more students. I focus on the three things that move enrollments for English schools, and do them well.</p>
-      <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Free%20SEO%20audit%20request&amp;body=Hi%20Vinicius%2C%0D%0A%0D%0AI%27d%20like%20a%20free%20SEO%20audit%20for%20my%20English%20school.%0D%0A%0D%0ASchool%20name%3A%20%0D%0AWebsite%3A%20%0D%0ACity%3A%20%0D%0AMain%20programs%20(General%20English%2C%20TOEFL%2C%20F-1...)%3A%20%0D%0A%0D%0AThanks!">Get Your Free SEO Audit</a>
+      <span class="kicker">Serviços</span>
+      <h2>SEO feito para escolas de inglês do Rio</h2>
+      <p>Menos enrolação, mais alunos. Foco nas três coisas que realmente trazem matrículas para uma escola de inglês, e faço isso bem feito.</p>
+      <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis&amp;body=Ol%C3%A1%2C%20Vinicius%21%0D%0A%0D%0AQuero%20um%20diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis%20para%20a%20minha%20escola.%0D%0A%0D%0ANome%20da%20escola%3A%20%0D%0ASite%3A%20%0D%0ABairro%3A%20%0D%0ACursos%20principais%20%28adultos%2C%20kids%2C%20preparat%C3%B3rios...%29%3A%20%0D%0A%0D%0AObrigado%21">Quero meu diagnóstico grátis</a>
     </div>
     <div>
       <div class="solution">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
         <div>
-          <h3>Local SEO &amp; Google Maps</h3>
-          <p>Show up in the map results when nearby students search <em>English classes near me</em> or <em>ESL school in Doral</em>. I optimize your Google Business Profile, reviews and local listings for Brickell, Downtown Miami, Doral, Coral Gables, Miami Beach and Kendall.</p>
+          <h3>SEO local e Google Maps</h3>
+          <p>Apareça no mapa quando alguém do bairro procura <em>curso de inglês perto de mim</em> ou <em>escola de inglês na Barra</em>. Otimizo seu Perfil da Empresa no Google, as avaliações e os cadastros locais para a Tijuca, Barra, Botafogo, Copacabana, Méier, Recreio, Niterói e onde mais você tiver alunos.</p>
         </div>
       </div>
       <div class="solution">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div>
         <div>
-          <h3>Program pages that rank</h3>
-          <p>One strong, fast page per program, such as General English, Intensive English for F-1 students, TOEFL &amp; IELTS prep and Business English. Written for students, structured for Google and AI search, with the technical fixes your site needs to rank.</p>
+          <h3>Páginas de curso que aparecem no Google</h3>
+          <p>Uma página forte e rápida para cada curso: inglês para adultos, kids &amp; teens, conversação, preparatórios e inglês corporativo. Escritas para o aluno, estruturadas para o Google e para a IA, com as correções técnicas que o seu site precisa.</p>
         </div>
       </div>
       <div class="solution">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></div>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M8 15l4-4 3 3 5-6"/></svg></div>
         <div>
-          <h3>Portuguese &amp; Spanish SEO</h3>
-          <p>Pages in Brazilian Portuguese (my native language) and Spanish that reach students in Brazil and Latin America while they're choosing where to study English abroad.</p>
+          <h3>Medição do que importa: contatos e matrículas</h3>
+          <p>Acompanho os <em>pedidos de aula experimental</em>, mensagens e formulários que chegam pelo Google, não só "visitas". Todo mês você recebe um relatório curto, em português claro, sem jargão técnico.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= SECTION 4: SOCIAL PROOF =================
-     You don't have results yet, so this section shows 3 open "founding partner" spots instead.
-     When you get a real result, replace one .slot card with a case-study card like this:
-
-     <article class="case">
-       <img src="case-school-name.webp" alt="Google rankings for School Name after 90 days" loading="lazy">
-       <div class="case-body">
-         <div class="case-metric">+120% organic traffic</div>
-         <p><strong>School Name, Miami</strong>: ESL school. Page 1 for "english classes miami" in 4 months.</p>
-       </div>
-     </article>
--->
-<section class="tinted" id="results">
+<!-- ================= SECTION 4: FREE AUDIT + FOUNDING SCHOOLS ================= -->
+<section class="tinted" id="diagnostico">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">Social proof</span>
-      <h2>Your School Could Be Our First Success Story</h2>
-      <p>Polyglot Search is new, so instead of showing you made-up numbers, I'm partnering with 3 Miami English schools at a founding rate. Their results (rankings, traffic and enrollment inquiries) will be published right here.</p>
+      <span class="kicker">Primeiro passo, sem risco</span>
+      <h2>Veja o que você recebe antes de pagar</h2>
+      <p>A Polyglot Search está começando no Rio. Por isso, em vez de números inventados, você recebe primeiro um diagnóstico grátis da sua escola. Depois decide se quer continuar.</p>
     </div>
 
-    <div class="slots">
-      <div class="slot">
-        <div class="slot-top">Founding partner #1 <span class="slot-open">Spot open</span></div>
-        <div class="slot-chart" aria-hidden="true"><i style="height:22%"></i><i style="height:30%"></i><i style="height:28%"></i><i style="height:44%"></i><i style="height:58%"></i><i style="height:72%"></i><i style="height:90%"></i></div>
-        <p>Your school's rankings, traffic growth and new inquiries, featured here.</p>
-      </div>
-      <div class="slot">
-        <div class="slot-top">Founding partner #2 <span class="slot-open">Spot open</span></div>
-        <div class="slot-chart" aria-hidden="true"><i style="height:18%"></i><i style="height:26%"></i><i style="height:38%"></i><i style="height:36%"></i><i style="height:52%"></i><i style="height:68%"></i><i style="height:84%"></i></div>
-        <p>Your school's rankings, traffic growth and new inquiries, featured here.</p>
-      </div>
-      <div class="slot">
-        <div class="slot-top">Founding partner #3 <span class="slot-open">Spot open</span></div>
-        <div class="slot-chart" aria-hidden="true"><i style="height:26%"></i><i style="height:24%"></i><i style="height:34%"></i><i style="height:48%"></i><i style="height:46%"></i><i style="height:66%"></i><i style="height:94%"></i></div>
-        <p>Your school's rankings, traffic growth and new inquiries, featured here.</p>
-      </div>
-    </div>
+    <article class="pcard">
+      <span class="ptag">Grátis · em até 3 dias úteis</span>
+      <h3>O que vem no seu diagnóstico</h3>
+      <ul class="checks">
+        <li>Onde a sua escola aparece hoje no Google e no Maps</li>
+        <li>As buscas do seu bairro que você está perdendo</li>
+        <li>O que os concorrentes próximos fazem melhor</li>
+        <li>As 5 melhorias mais rápidas, em ordem de prioridade</li>
+      </ul>
+      <p class="pnote">Por e-mail, em português, sem compromisso.</p>
+    </article>
 
     <div class="founding">
       <div>
-        <span class="badge"><i></i>Only 3 spots</span>
-        <h3 style="font-family:var(--display); font-size:1.6rem; font-weight:800">What founding partner schools get</h3>
-        <p>You get senior-level attention and a lower price. I get the chance to prove results and tell your story.</p>
+        <span class="badge"><i></i>Só 3 vagas no Rio</span>
+        <h3 style="font-family:var(--display); font-size:1.6rem; font-weight:800">Seja uma das 3 escolas fundadoras</h3>
+        <p>Você recebe atenção sênior e um preço menor. Eu ganho a chance de provar resultados e contar a sua história aqui, com números reais.</p>
       </div>
       <div>
         <ul class="checks">
-          <li>Reduced founding-partner pricing, locked in for as long as we work together</li>
-          <li>Direct access to me, no account managers</li>
-          <li>Month-to-month, no long-term contract</li>
-          <li>In return: an honest testimonial and permission to share your results here</li>
+          <li>Preço de escola fundadora, garantido enquanto trabalharmos juntos</li>
+          <li>Contato direto comigo, sem gerente de conta</li>
+          <li>Mês a mês, sem fidelidade</li>
+          <li>Em troca: um depoimento sincero e permissão para mostrar os resultados aqui</li>
         </ul>
-        <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Founding%20partner%20application&amp;body=Hi%20Vinicius%2C%0D%0A%0D%0AI%27m%20interested%20in%20a%20founding%20partner%20spot.%0D%0A%0D%0ASchool%20name%3A%20%0D%0AWebsite%3A%20%0D%0ACity%3A%20%0D%0A%0D%0AThanks!">Apply for a Founding Spot</a>
+        <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Vaga%20de%20escola%20fundadora&amp;body=Ol%C3%A1%2C%20Vinicius%21%0D%0A%0D%0ATenho%20interesse%20em%20uma%20vaga%20de%20escola%20fundadora.%0D%0A%0D%0ANome%20da%20escola%3A%20%0D%0ASite%3A%20%0D%0ABairro%3A%20%0D%0A%0D%0AObrigado%21">Quero uma vaga de escola fundadora</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ================= SECTION 5: WHY YOU? ================= -->
-<section id="why-us">
+<section id="por-que-nos">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">Why us</span>
-      <h2>In a Sea of Miami SEO Agencies, Why Polyglot Search?</h2>
-      <p>Most agencies sell SEO to everyone: dentists, lawyers, restaurants. I only work with English schools in Miami, and that changes everything.</p>
+      <span class="kicker">Por que a Polyglot Search</span>
+      <h2>Com tanta agência por aí, por que eu?</h2>
+      <p>A maioria das agências faz SEO para todo mundo: dentista, advogado, restaurante. Eu trabalho só com escolas de inglês, e isso muda tudo.</p>
     </div>
     <div class="whyus-grid">
       <ul class="diff">
-        <li><div><strong>English schools only</strong>Your strategy is built on what works for ESL schools: programs, F-1 visas, student questions and start dates.</div></li>
-        <li><div><strong>A native Portuguese speaker</strong>I know how students in Brazil research and choose an English school abroad, a market most Miami agencies can't reach.</div></li>
-        <li><div><strong>Results, not busywork</strong>No reports full of jargon. I track what matters to you: enrollment inquiries.</div></li>
-        <li><div><strong>Data-driven by background</strong>I'm a data scientist, so every decision is backed by search data and competitor analysis, not guesswork.</div></li>
-        <li><div><strong>Direct access to the founder</strong>You work with me, not a junior or an account manager.</div></li>
-        <li><div><strong>Your business hours</strong>I'm based in Brazil, only 1–2 hours ahead of Miami, and reachable by email and video call.</div></li>
+        <li><div><strong>Só escolas de inglês</strong>A estratégia é pensada para cursos, turmas, aula experimental e temporadas de matrícula.</div></li>
+        <li><div><strong>Falo a língua do seu negócio</strong>Sou poliglota: português nativo, inglês, espanhol e francês. Sei como um aluno escolhe um curso de inglês.</div></li>
+        <li><div><strong>Resultado, não enrolação</strong>Nada de relatório cheio de jargão. Acompanho o que importa para você: contatos e matrículas.</div></li>
+        <li><div><strong>Sou cientista de dados</strong>Cada decisão vem de dados de busca e análise de concorrentes, não de achismo.</div></li>
+        <li><div><strong>Contato direto com o fundador</strong>Você fala comigo, não com um estagiário ou um gerente de conta.</div></li>
+        <li><div><strong>100% remoto, no seu horário</strong>Reuniões por videochamada no horário de Brasília. Sem deslocamento, sem perder tempo no trânsito.</div></li>
       </ul>
       <div class="whyus-art" aria-hidden="true">
         <svg viewBox="0 0 300 240" role="presentation">
@@ -517,75 +525,85 @@
 </section>
 
 <!-- ================= SECTION 6: ABOUT YOU ================= -->
-<section class="tinted" id="about">
+<section class="tinted" id="sobre">
   <div class="wrap">
     <div class="about-card">
-      <img class="photo" src="vinicius.webp" alt="Vinicius, founder of Polyglot Search" width="600" height="800" loading="lazy">
+      <img class="photo" src="vinicius.webp" alt="Vinicius, fundador da Polyglot Search" width="600" height="800" loading="lazy">
       <div class="about-text">
-        <span class="kicker">About you</span>
-        <h2>About Polyglot Search</h2>
-        <p>Hi, my name is Vinicius, and I started Polyglot Search to help English schools in Miami get found by the students who are already looking for them.</p>
-        <p>I'm a Brazilian data scientist. My work has been building models that help companies understand their customers and decide where to focus their sales efforts. Polyglot Search applies the same thinking to SEO: find out exactly where your future students are searching, and make sure your school is the answer they find.</p>
-        <p>I focus only on English schools in Miami because a narrow focus means better results. I study your market deeply, from the programs students compare to the schools competing with you nearby, and every school I work with benefits from what works for the others.</p>
-        <p class="signature">Vinicius, founder of Polyglot Search</p>
+        <span class="kicker">Quem sou eu</span>
+        <h2>Prazer, Vinicius</h2>
+        <ul class="langs" aria-label="Idiomas que eu falo">
+          <li class="native">Português (nativo)</li>
+          <li>Inglês</li>
+          <li>Espanhol</li>
+          <li>Francês</li>
+        </ul>
+        <p>Criei a Polyglot Search para ajudar escolas de inglês a serem encontradas pelos alunos que já estão procurando por elas.</p>
+        <p>Sou brasileiro e cientista de dados. Meu trabalho tem sido construir modelos que ajudam empresas a entender seus clientes e decidir onde concentrar o esforço de vendas. A Polyglot Search aplica a mesma lógica ao SEO: descobrir onde os seus futuros alunos estão pesquisando e garantir que a sua escola seja a resposta que eles encontram.</p>
+        <p>Foco em escolas de inglês do Rio porque um foco estreito traz resultados melhores. Estudo o seu mercado a fundo, dos cursos que os alunos comparam às escolas que concorrem com você no bairro, e cada escola que atendo se beneficia do que funciona para as outras.</p>
+        <p class="signature">Vinicius, fundador da Polyglot Search</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ================= SECTION 7: FREQUENTLY ASKED QUESTIONS ================= -->
-<section id="faq">
+<section id="duvidas">
   <div class="wrap">
     <div class="section-head">
-      <span class="kicker">FAQ</span>
-      <h2>Questions Schools Ask Me</h2>
+      <span class="kicker">Dúvidas</span>
+      <h2>Perguntas que as escolas me fazem</h2>
     </div>
     <div class="faq">
       <details>
-        <summary>What happens after I request the free audit?</summary>
-        <p>Within 3 business days you get a short report by email: where you rank today, what your competitors do better, and the 5 quickest wins. If it's a fit, we agree on a focused 90-day plan. Then I do the work and send you a monthly report on rankings, traffic and inquiries.</p>
+        <summary>O que acontece depois que eu peço o diagnóstico?</summary>
+        <p>Em até 3 dias úteis você recebe por e-mail um relatório curto: onde a sua escola aparece hoje, o que os concorrentes fazem melhor e as 5 melhorias mais rápidas. Se fizer sentido para você, combinamos um plano de 90 dias. Aí eu faço o trabalho e envio um relatório mensal com posições, visitas e contatos.</p>
       </details>
       <details>
-        <summary>How long does SEO take to show results?</summary>
-        <p>SEO is a long-term channel. Quick wins, like Google Business Profile improvements, can show up within weeks. Most schools see meaningful growth in rankings and inquiries within 3–6 months, depending on competition and where the website starts.</p>
+        <summary>Em quanto tempo o SEO dá resultado?</summary>
+        <p>SEO é um canal de médio e longo prazo. Vitórias rápidas, como melhorar o Perfil da Empresa no Google, podem aparecer em poucas semanas. A maioria das escolas vê um crescimento real em posições e contatos entre 3 e 6 meses, dependendo da concorrência e de como o site está hoje. Por isso vale começar antes da próxima temporada de matrícula.</p>
       </details>
       <details>
-        <summary>How much does it cost?</summary>
-        <p>It depends on how many programs and locations you want to rank for. After the free audit you get a fixed monthly price, with no hidden fees. Founding partner schools get a reduced rate.</p>
+        <summary>Quanto custa?</summary>
+        <p>Depende de quantos cursos e unidades você quer posicionar. Depois do diagnóstico você recebe um valor mensal fixo, sem taxas escondidas. As escolas fundadoras pagam menos.</p>
       </details>
       <details>
-        <summary>Can you guarantee a #1 ranking on Google?</summary>
-        <p>No, and be careful with anyone who does. Nobody controls Google's algorithm. What I can promise is a clear plan, transparent work and monthly reports so you see exactly what's improving.</p>
+        <summary>Tem fidelidade ou contrato longo?</summary>
+        <p>Não. O trabalho é mês a mês e você pode parar quando quiser. Prefiro que você continue porque está vendo resultado, não por causa de uma multa.</p>
       </details>
       <details>
-        <summary>You're based in Brazil. Can you still help a school in Miami?</summary>
-        <p>Yes. SEO work happens on your website and your Google profiles, which I can do fully remotely. I'm only 1–2 hours ahead of Miami time, so we share business hours.</p>
+        <summary>Você garante o 1º lugar no Google?</summary>
+        <p>Não, e desconfie de quem garante. Ninguém controla o algoritmo do Google. O que eu prometo é um plano claro, trabalho transparente e relatórios mensais para você ver exatamente o que está melhorando.</p>
       </details>
       <details>
-        <summary>What kinds of schools do you work with?</summary>
-        <p>English and ESL schools in the Miami area, including intensive English programs for F-1 students, TOEFL and IELTS prep centers, Business English and English classes for kids and teens. If your school is elsewhere in South Florida, get in touch anyway.</p>
+        <summary>O atendimento é 100% remoto. Funciona para uma escola no Rio?</summary>
+        <p>Sim. O trabalho de SEO acontece no seu site e nos seus perfis do Google, e tudo isso pode ser feito a distância. As reuniões são por videochamada, no horário de Brasília, e você me encontra por e-mail sempre que precisar.</p>
       </details>
       <details>
-        <summary>Do I need a new website?</summary>
-        <p>Usually not. I work with your existing site, whether it's WordPress, Wix, Squarespace or custom-built. If something is truly blocking growth, I'll explain why and what your options are.</p>
+        <summary>Com que tipo de escola você trabalha?</summary>
+        <p>Escolas de inglês do Rio de Janeiro e do Grande Rio: cursos de inglês para adultos, crianças e adolescentes, conversação, preparatórios para TOEFL, IELTS e Cambridge, e inglês corporativo. Se a sua escola fica em outra cidade, fale comigo mesmo assim.</p>
+      </details>
+      <details>
+        <summary>Preciso de um site novo?</summary>
+        <p>Normalmente não. Trabalho com o site que você já tem, seja WordPress, Wix, Squarespace ou feito sob medida. Se alguma coisa estiver realmente travando o crescimento, eu explico o porquê e quais são as opções.</p>
       </details>
     </div>
   </div>
 </section>
 
 <!-- ================= CLOSING CALL TO ACTION ================= -->
-<section id="contact" style="padding-top:0">
+<section id="contato" style="padding-top:0">
   <div class="wrap">
     <div class="final">
-      <h2>Ready to Get More Students From Google?</h2>
-      <p>Send me your school's website and I'll send you a free SEO audit within 3 business days.</p>
-      <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Free%20SEO%20audit%20request&amp;body=Hi%20Vinicius%2C%0D%0A%0D%0AI%27d%20like%20a%20free%20SEO%20audit%20for%20my%20English%20school.%0D%0A%0D%0ASchool%20name%3A%20%0D%0AWebsite%3A%20%0D%0ACity%3A%20%0D%0AMain%20programs%20(General%20English%2C%20TOEFL%2C%20F-1...)%3A%20%0D%0A%0D%0AThanks!">
-        Get Your Free SEO Audit
+      <h2>Pronto para receber mais alunos pelo Google?</h2>
+      <p>Me mande o site da sua escola e eu envio um diagnóstico de SEO grátis em até 3 dias úteis.</p>
+      <a class="btn" href="mailto:hello@polyglotsearch.com?subject=Diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis&amp;body=Ol%C3%A1%2C%20Vinicius%21%0D%0A%0D%0AQuero%20um%20diagn%C3%B3stico%20de%20SEO%20gr%C3%A1tis%20para%20a%20minha%20escola.%0D%0A%0D%0ANome%20da%20escola%3A%20%0D%0ASite%3A%20%0D%0ABairro%3A%20%0D%0ACursos%20principais%20%28adultos%2C%20kids%2C%20preparat%C3%B3rios...%29%3A%20%0D%0A%0D%0AObrigado%21">
+        Quero meu diagnóstico grátis
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <div class="email-line">
-        Or email me directly: <a href="mailto:hello@polyglotsearch.com">hello@polyglotsearch.com</a>
-        <button class="copy-btn" type="button" data-copy="hello@polyglotsearch.com">Copy email</button>
+        Ou escreva direto para: <a href="mailto:hello@polyglotsearch.com">hello@polyglotsearch.com</a>
+        <button class="copy-btn" type="button" data-copy="hello@polyglotsearch.com">Copiar e-mail</button>
       </div>
     </div>
   </div>
@@ -597,9 +615,9 @@
   <div class="wrap">
     <div class="foot-brand">
       <img src="logo.webp" alt="Polyglot Search" width="126" height="36" loading="lazy">
-      <p><strong>SEO for English Schools in Miami.</strong> Serving English and ESL schools in Brickell, Downtown Miami, Doral, Coral Gables, Miami Beach, Kendall and across Miami-Dade.</p>
+      <p><strong>SEO para escolas de inglês no Rio de Janeiro.</strong> Atendo escolas na Tijuca, Barra da Tijuca, Botafogo, Copacabana, Méier, Recreio, Niterói e em todo o Grande Rio.</p>
     </div>
-    <p>© 2026 Polyglot Search · <a href="mailto:hello@polyglotsearch.com">hello@polyglotsearch.com</a></p>
+    <p>© 2026 Polyglot Search · <a href="mailto:hello@polyglotsearch.com">hello@polyglotsearch.com</a> · <a href="/en/" hreflang="en" lang="en">English</a></p>
   </div>
 </footer>
 
@@ -609,7 +627,7 @@
       var label = btn.textContent;
       if (!navigator.clipboard) return;
       navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(function () {
-        btn.textContent = 'Copied!';
+        btn.textContent = 'Copiado!';
         setTimeout(function () { btn.textContent = label; }, 1800);
       }).catch(function () {});
     });
